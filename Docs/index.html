@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Estudiantes en riesgo | Univirtual</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>Univirtual</h1>
+            <p>Panel de seguimiento académico</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <h2>Estudiantes en riesgo</h2>
+            <p>
+                Estudiantes que llevan más de 14 días sin ingresar
+                a sus cursos o que nunca han ingresado.
+            </p>
+        </section>
+
+        <section class="filters">
+
+            <label for="filtroCurso">Filtrar por curso:</label>
+
+            <select id="filtroCurso">
+                <option value="">Todos los cursos</option>
+            </select>
+
+        </section>
+
+        <section class="summary">
+            <p>
+                Estudiantes encontrados:
+                <strong id="totalEstudiantes">0</strong>
+            </p>
+        </section>
+
+        <section class="table-container">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Estudiante</th>
+                        <th>Correo</th>
+                        <th>Curso</th>
+                        <th>Último acceso</th>
+                        <th>Días sin ingresar</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablaEstudiantes">
+                    <tr>
+                        <td colspan="5">Cargando información...</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <p id="mensajeError" class="error"></p>
+
+    </main>
+
+    <footer>
+        <p>Prueba técnica - Área de Sistemas Univirtual</p>
+        <p>Fecha de corte: 15 de noviembre de 2026</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+
+</body>
+</html>
